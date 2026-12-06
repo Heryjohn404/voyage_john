@@ -1,0 +1,299 @@
+@font-face {
+    font-family: police;
+    src: url(police/Casket\ Breath.TTF);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ============================================================================================================
+===============================================================================================================
+            HEADER
+===============================================================================================================
+=============================================================================================================== */
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/* titre */
+header  h1{
+    text-transform: uppercase;
+    letter-spacing: .5vw;
+} 
+header h1 span{
+    color: red;
+    font-size: 5vw;
+}
+/* navigateur */
+header nav{
+    width: 40%;
+}
+/* navigateur ul */
+header nav ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 10vw;
+
+    list-style: none;
+}
+/* navigateur ul li a */
+header nav ul li a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+/* ============================================================================================================
+===============================================================================================================
+            SECTION I
+===============================================================================================================
+=============================================================================================================== */
+#sect1{
+    text-align: center;
+
+    background-image: url(pic/backgournd.jpg);
+     background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 50vw;
+}
+.para{
+    padding: 20vw;
+}
+/* paragraphe */
+.para p{
+    font-size: 5vw;
+    color: aliceblue;
+    font-family: police;
+}
+.para p span{
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 1vw .1vw  #00000080;
+    letter-spacing: .0vw;
+}
+/* lien */
+.para button{
+    text-transform: capitalize;
+    border: none;
+    border-radius: 1vw;
+    font-size: 2vw;
+    width: 10vw;
+    padding: 2vw;
+    background: orange;
+    color: aliceblue;
+
+    transition: 1s;
+}
+/* Animation btn*/
+button:hover{
+    transform: scale(1.2);
+    background: burlywood;
+    box-shadow: black;
+}
+/* ============================================================================================================
+===============================================================================================================
+        SECTION II
+===============================================================================================================
+=============================================================================================================== */
+#sect2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 10vw;
+    padding: 5vw;
+}
+/* icon */
+.icon  a{
+    border: .1vw solid black;
+    border-radius: 50%;
+    padding: 2vw;
+    width: 5vw;
+    font-size: 5vw;
+    color: red;
+
+    transition: 2s;
+
+}
+.icon:hover {
+    transform: scale(1.2);
+}
+
+/* icon titre */
+.icon h2{
+    padding-top: 5vw;
+    text-transform: uppercase;
+    padding-bottom: 2vw;
+}
+/* ============================================================================================================
+===============================================================================================================
+        SECTION II
+===============================================================================================================
+=============================================================================================================== */
+#photo{
+    padding: 5vw;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+
+    gap: 10vw;
+
+    background: rgba(185, 180, 180, 0.245);
+}
+
+.box1{
+    width: 50vw;
+    height: 18vw;
+
+    display: flex;
+
+    border-radius: .5vw;
+    overflow: hidden;
+
+    box-shadow: 0 0.3vw 1vw rgba(0, 0, 0, 0.2);
+}
+.card-text{
+    width: 65%;
+    padding: 2vw;
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0,95);
+}
+.card-text h3{
+    text-transform: uppercase;
+    font-size: 1.5vw;
+    margin: 0 0 1vw;
+}
+hr{
+    width: 80%;
+    margin: 0 auto 1.5vw;
+}
+.card-text p{
+    font-size: 0.9vw;
+    line-height: 1.5;
+    margin-bottom: 1.5vw;
+}
+.card-text a{
+    display: inline-block;
+
+    padding: 0.8vw 1.5vw;
+
+    background: orange;
+    color: aliceblue;
+
+    text-decoration: none;
+    border-radius: 0.5vw;
+
+    font-size: 0.9vw;
+}
+.card-img{
+    width: 35%;
+    background-image: url(pic/2.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+/* box2 */
+.box2{
+    width: 50vw;
+    height: 18vw;
+
+    display: flex;
+
+    border-radius: .5vw;
+    overflow: hidden;
+
+    box-shadow: 0 0.3vw 1vw rgba(0, 0, 0, 0.2);
+}
+.card-text2{
+    width: 65%;
+    padding: 2vw;
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0,95);
+}
+.card-text2 h3{
+    text-transform: uppercase;
+    font-size: 1.5vw;
+    margin: 0 0 1vw;
+}
+hr{
+    width: 80%;
+    margin: 0 auto 1.5vw;
+}
+.card-text2 p{
+    font-size: 0.9vw;
+    line-height: 1.5;
+    margin-bottom: 1.5vw;
+}
+.card-text2 a{
+    display: inline-block;
+
+    padding: 0.8vw 1.5vw;
+
+    background: orange;
+    color: aliceblue;
+
+    text-decoration: none;
+    border-radius: 0.5vw;
+
+    font-size: 0.9vw;
+}
+.card-img2{
+    width: 35%;
+    background-image: url(pic/3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+/* ============================================================================================================
+===============================================================================================================
+        SECTION III
+===============================================================================================================
+=============================================================================================================== */
+#sect3{
+    text-align: center;
+    padding: 5vw;
+}
+#sect3 h4{
+    font-size: 3vw;
+}
+hr{
+    width: 40%;
+    margin: 0 auto 1.5vw;
+}
+.label{
+    padding-top: 1vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/* label button */
+.label button{
+    padding: .1vw;
+    background: rgba(35, 49, 209, 0.542);
+    border-radius: .1vw;
+    border: none;
+}
+/* ============================================================================================================
+===============================================================================================================
+        FOOTER
+===============================================================================================================
+=============================================================================================================== */
+footer{
+    text-align: center;
+    background: rgb(33, 33, 204);
+    padding: 2vw;
+    line-height: 4vw;
+}
+footer h1{
+    text-transform: uppercase;
+    letter-spacing: .5vw;  
+    font-size: 4vw; 
+    color: aliceblue;
+}
+footer h1 span{
+    color: red;
+}
